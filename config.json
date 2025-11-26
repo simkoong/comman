@@ -1,0 +1,26 @@
+{
+    "daily_limits": {
+        "Monday": 180,
+        "Tuesday": 180,
+        "Wednesday": 180,
+        "Thursday": 180,
+        "Friday": 180,
+        "Saturday": 300,
+        "Sunday": 300
+    },
+    "program_limits": {},
+    "blocked_programs": [],
+    "blocked_urls": [],
+    "admin_password": "",
+    "notifications": {
+        "warning_times": [
+            10,
+            1
+        ],
+        "enabled": true
+    },
+    "actions": {
+        "daily_limit_action": "warn",
+        "program_limit_action": "terminate"
+    }
+}
