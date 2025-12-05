@@ -74,6 +74,10 @@ class ComputerControlService:
             print(f"관리자 권한 요청 실패: {e}")
     
     def _apply_url_blocks(self):
+
+
+
+        
         """URL 차단 적용"""
         blocked_urls = self.config.get_blocked_urls()
         if blocked_urls:
